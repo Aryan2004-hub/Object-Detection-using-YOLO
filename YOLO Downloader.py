@@ -6,7 +6,6 @@ print("=" * 700)
 print("SETUP: Object Detection (YOLO)")
 print("=" * 700)
 
-# Download YOLO files
 files_to_download = [
     ("https://pjreddie.com/media/files/yolov3.weights", "yolov3.weights"),
     ("https://raw.githubusercontent.com/pjreddie/darknet/master/cfg/yolov3.cfg", "yolov3.cfg"),
